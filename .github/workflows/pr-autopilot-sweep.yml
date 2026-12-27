@@ -30,7 +30,7 @@ jobs:
           domain: sts.zebradil.dev
           scope: ${{ github.repository_owner }}
           identity: pr-autopilot
-      - uses: Zebradil/pr-autopilot@72c127fbe12993ba1914831c31113e860c09f48d # v1.5.0
+      - uses: Zebradil/pr-autopilot@6c1ccf926ea05a66eecf1e0064c0b78c3e7e8a2d # v1.6.1
         with:
           dry-run: ${{ inputs.dry_run }}
           token: ${{ steps.sts.outputs.token }}
