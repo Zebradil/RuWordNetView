@@ -10,11 +10,13 @@
     "gomodTidy",
     "gomodUpdateImportPaths",
   ],
-  // The dependency bot of Zebradil/pult updates these.
-  "github-actions": {
-    enabled: false,
-  },
   packageRules: [
+    {
+      description: "The dependency bot of Zebradil/pult updates the actions; tool versions in the workflows stay here",
+      matchManagers: ["github-actions"],
+      matchDepTypes: ["action", "workflow"],
+      enabled: false,
+    },
     // Enable automerging for non-major updates to all dependencies
     {
       automerge: true,
