@@ -93,4 +93,4 @@ LexemeView
 - The `+` in sense URLs (`/ru/sense/СТОЛ+1`) is a literal plus sign (path segment, not query string). `parseSenseSpec` splits on the last `+` followed by digits.
 - ILI relations query uses `$2 LIKE '%' || substring(ili.wn_id, '.$') || '%'` which checks if the last char of the WN id appears in the partOfSpeech string (`"as"` for Adj, `"n"`/`"v"` for N/V).
 - Nginx (`docker/nginx/`) is kept as SSL terminator + proxy cache. `app.conf` uses `proxy_pass http://app:8000`. Cache validity: 200/302 for 60 days.
-- Dependencies are auto-updated by Renovate (`renovate.json`).
+- Dependencies are auto-updated by Renovate (`renovate.json5`), GitHub Actions by the bot of Zebradil/pult.
